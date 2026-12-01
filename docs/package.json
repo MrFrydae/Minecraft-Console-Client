@@ -27,5 +27,8 @@
   },
   "dependencies": {
     "anywhere": "^1.6.0"
+  },
+  "resolutions": {
+    "@vuepress/bundler-vite/vite": "7.3.8"
   }
 }
